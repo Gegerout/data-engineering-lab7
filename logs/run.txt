@@ -1,0 +1,50 @@
+2026-12-15T15:43:41.001+00:00 sink pid 11003
+2026-12-15T15:43:41.003+00:00 decision_1 pid 11004
+2026-12-15T15:43:41.005+00:00 producer pid 11005
+{'time': '2026-12-15T15:43:42.305+00:00', 'phase': 'first', 'end': 150, 'offset': 0, 'lag': 150, 'iceberg': 0, 'outstanding': 150}
+{'time': '2026-12-15T15:43:44.336+00:00', 'phase': 'first', 'end': 150, 'offset': 6, 'lag': 144, 'iceberg': 5, 'outstanding': 145}
+{'time': '2026-12-15T15:43:46.361+00:00', 'phase': 'first', 'end': 150, 'offset': 11, 'lag': 139, 'iceberg': 10, 'outstanding': 140}
+{'time': '2026-12-15T15:43:48.389+00:00', 'phase': 'first', 'end': 150, 'offset': 17, 'lag': 133, 'iceberg': 15, 'outstanding': 135}
+{'time': '2026-12-15T15:43:50.423+00:00', 'phase': 'first', 'end': 150, 'offset': 21, 'lag': 129, 'iceberg': 20, 'outstanding': 130}
+{'time': '2026-12-15T15:43:52.455+00:00', 'phase': 'first', 'end': 150, 'offset': 28, 'lag': 122, 'iceberg': 25, 'outstanding': 125}
+{'time': '2026-12-15T15:43:54.496+00:00', 'phase': 'first', 'end': 150, 'offset': 34, 'lag': 116, 'iceberg': 30, 'outstanding': 120}
+{'time': '2026-12-15T15:43:56.529+00:00', 'phase': 'first', 'end': 150, 'offset': 42, 'lag': 108, 'iceberg': 40, 'outstanding': 110}
+{'time': '2026-12-15T15:43:58.564+00:00', 'phase': 'first', 'end': 150, 'offset': 48, 'lag': 102, 'iceberg': 45, 'outstanding': 105}
+{'time': '2026-12-15T15:44:00.605+00:00', 'phase': 'first', 'end': 150, 'offset': 54, 'lag': 96, 'iceberg': 50, 'outstanding': 100}
+{'time': '2026-12-15T15:44:02.642+00:00', 'phase': 'first', 'end': 150, 'offset': 59, 'lag': 91, 'iceberg': 55, 'outstanding': 95}
+{'time': '2026-12-15T15:44:04.683+00:00', 'phase': 'first', 'end': 150, 'offset': 64, 'lag': 86, 'iceberg': 60, 'outstanding': 90}
+{'time': '2026-12-15T15:44:06.739+00:00', 'phase': 'first', 'end': 150, 'offset': 69, 'lag': 81, 'iceberg': 65, 'outstanding': 85}
+{'time': '2026-12-15T15:44:08.798+00:00', 'phase': 'first', 'end': 150, 'offset': 75, 'lag': 75, 'iceberg': 70, 'outstanding': 80}
+2026-12-15T15:44:08.803+00:00 SIGKILL 11004 after committed offset 75
+{'time': '2026-12-15T15:44:08.830+00:00', 'phase': 'stopped', 'end': 150, 'offset': 75, 'lag': 75, 'iceberg': 70, 'outstanding': 80}
+{'time': '2026-12-15T15:44:38.854+00:00', 'phase': 'stopped', 'end': 150, 'offset': 75, 'lag': 75, 'iceberg': 75, 'outstanding': 75}
+$ docker compose exec -T kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group mobile-decisions
+
+Consumer group 'mobile-decisions' has no active members.
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+mobile-decisions vacancies       0          75              150             75              -               -               -{'time': '2026-12-15T15:45:08.883+00:00', 'phase': 'stopped', 'end': 150, 'offset': 75, 'lag': 75, 'iceberg': 75, 'outstanding': 75}
+{'time': '2026-12-15T15:45:38.850+00:00', 'phase': 'stopped', 'end': 150, 'offset': 75, 'lag': 75, 'iceberg': 75, 'outstanding': 75}
+{'time': '2026-12-15T15:46:06.859+00:00', 'phase': 'stopped', 'end': 150, 'offset': 75, 'lag': 75, 'iceberg': 75, 'outstanding': 75}
+2026-12-15T15:46:08.807+00:00 decision_2 pid 11484
+{'time': '2026-12-15T15:46:08.836+00:00', 'phase': 'second', 'end': 150, 'offset': 75, 'lag': 75, 'iceberg': 75, 'outstanding': 75}
+{'time': '2026-12-15T15:46:10.882+00:00', 'phase': 'second', 'end': 150, 'offset': 80, 'lag': 70, 'iceberg': 75, 'outstanding': 75}
+{'time': '2026-12-15T15:46:12.914+00:00', 'phase': 'second', 'end': 150, 'offset': 85, 'lag': 65, 'iceberg': 80, 'outstanding': 70}
+{'time': '2026-12-15T15:46:14.950+00:00', 'phase': 'second', 'end': 150, 'offset': 90, 'lag': 60, 'iceberg': 85, 'outstanding': 65}
+{'time': '2026-12-15T15:46:16.991+00:00', 'phase': 'second', 'end': 150, 'offset': 95, 'lag': 55, 'iceberg': 95, 'outstanding': 55}
+{'time': '2026-12-15T15:46:19.036+00:00', 'phase': 'second', 'end': 150, 'offset': 100, 'lag': 50, 'iceberg': 100, 'outstanding': 50}
+{'time': '2026-12-15T15:46:21.096+00:00', 'phase': 'second', 'end': 150, 'offset': 107, 'lag': 43, 'iceberg': 105, 'outstanding': 45}
+{'time': '2026-12-15T15:46:23.143+00:00', 'phase': 'second', 'end': 150, 'offset': 112, 'lag': 38, 'iceberg': 110, 'outstanding': 40}
+{'time': '2026-12-15T15:46:25.198+00:00', 'phase': 'second', 'end': 150, 'offset': 117, 'lag': 33, 'iceberg': 115, 'outstanding': 35}
+{'time': '2026-12-15T15:46:27.272+00:00', 'phase': 'second', 'end': 150, 'offset': 123, 'lag': 27, 'iceberg': 120, 'outstanding': 30}
+{'time': '2026-12-15T15:46:29.328+00:00', 'phase': 'second', 'end': 150, 'offset': 129, 'lag': 21, 'iceberg': 125, 'outstanding': 25}
+{'time': '2026-12-15T15:46:31.391+00:00', 'phase': 'second', 'end': 150, 'offset': 135, 'lag': 15, 'iceberg': 130, 'outstanding': 20}
+{'time': '2026-12-15T15:46:33.438+00:00', 'phase': 'second', 'end': 150, 'offset': 140, 'lag': 10, 'iceberg': 135, 'outstanding': 15}
+{'time': '2026-12-15T15:46:35.482+00:00', 'phase': 'second', 'end': 150, 'offset': 145, 'lag': 5, 'iceberg': 145, 'outstanding': 5}
+{'time': '2026-12-15T15:46:37.538+00:00', 'phase': 'finished', 'end': 150, 'offset': 150, 'lag': 0, 'iceberg': 150, 'outstanding': 0}
+$ docker compose exec -T kafka /opt/kafka/bin/kafka-consumer-groups.sh --bootstrap-server kafka:9092 --describe --group mobile-decisions
+
+Consumer group 'mobile-decisions' has no active members.
+
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+mobile-decisions vacancies       0          150             150             0               -               -               -

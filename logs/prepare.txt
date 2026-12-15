@@ -1,0 +1,8 @@
+Silver snapshot 5789267209927704475
+Rows 3771 unique descriptions 2871 duplicates removed 900
+Selected 150 unique ids 150
+1 2024-09-14 107158870
+2 2024-09-14 107158728
+149 2024-09-11 107154419
+150 2024-09-11 107153229
+Longest description 5031 characters

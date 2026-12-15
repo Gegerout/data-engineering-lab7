@@ -1,0 +1,2 @@
+vacancies partitions=1 replicas= [1] fields= ['vacancy_id', 'name', 'description', 'sent_at']
+answers partitions=1 replicas= [1] fields= ['vacancy_id', 'grade', 'work_format', 'model', 'answered_at']

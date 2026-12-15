@@ -1,0 +1,10 @@
+$ .venv/bin/python scripts/evidence.py experiment
+Longest: 20 over 512 tokens: 17
+ID         chars   whole       chunks      reference
+106906819  5031    удалённо    не указано  не указано
+107195440  4397    удалённо    не указано  удалённо
+106842718  3764    не указано  офис        офис
+107213156  2700    не указано  гибрид      удалённо
+full: 14/20, 4.074 s
+chunks: 15/20, 6.699 s
+Changed: 4/20, time ratio: 1.644

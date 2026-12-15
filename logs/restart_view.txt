@@ -1,0 +1,19 @@
+$ .venv/bin/python scripts/evidence.py restart
+2026-12-15T15:44:08.241+00:00 read 74 101020118
+2026-12-15T15:44:08.562+00:00 committed 75
+2026-12-15T15:44:08.803+00:00 SIGKILL 11004 after committed offset 75
+2026-12-15T15:46:08.807+00:00 decision_2 pid 11484
+Downtime: 120.001 s
+2026-12-15T15:46:09.037+00:00 read 75 101019344
+2026-12-15T15:46:09.337+00:00 committed 76
+UTC       phase      end  offset  lag  Iceberg  outstanding
+15:43:42  first      150       0  150        0          150
+15:43:56  first      150      42  108       40          110
+15:44:08  first      150      75   75       70           80
+15:44:08  stopped    150      75   75       70           80
+15:45:08  stopped    150      75   75       75           75
+15:46:06  stopped    150      75   75       75           75
+15:46:08  second     150      75   75       75           75
+15:46:23  second     150     112   38      110           40
+15:46:35  second     150     145    5      145            5
+15:46:37  finished   150     150    0      150            0

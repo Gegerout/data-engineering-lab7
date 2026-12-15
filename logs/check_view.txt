@@ -1,0 +1,23 @@
+$ .venv/bin/python scripts/evidence.py check
+table vacancies.answers_lab7
+snapshot 6580112314803313779
+sent 150
+answers 150
+iceberg 150
+unique 150
+missing 0
+extra 0
+duplicates 0
+fields ['vacancy_id', 'grade', 'work_format', 'model', 'answered_at']
+csv_matches True
+grades {'senior': 24, 'junior': 87, 'middle': 36, 'lead': 3}
+formats {'не указано': 41, 'офис': 36, 'удалённо': 67, 'гибрид': 6}
+active_s 54.11
+active_per_min 166.33
+wall_s 176.01
+wall_per_min 51.13
+max_lag 150
+final_lag 0
+last_before (74, 101020118)
+first_after (75, 101019344)
+PASS: Silver selection, both topics, restart, Iceberg and CSV

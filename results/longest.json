@@ -1,0 +1,522 @@
+[
+  {
+    "vacancy_id": 106906819,
+    "length": 5031,
+    "reference": "не указано",
+    "full": "удалённо",
+    "full_s": 0.19776583299972117,
+    "full_parts": [
+      {
+        "tokens": 1103,
+        "work_format": "удалённо"
+      }
+    ],
+    "chunks": "не указано",
+    "chunks_s": 0.5575010420288891,
+    "chunks_parts": [
+      {
+        "tokens": 370,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 370,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 370,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 143,
+        "work_format": "не указано"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 107195440,
+    "length": 4397,
+    "reference": "удалённо",
+    "chunks": "не указано",
+    "chunks_s": 0.4621919589699246,
+    "chunks_parts": [
+      {
+        "tokens": 368,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 368,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 338,
+        "work_format": "не указано"
+      }
+    ],
+    "full": "удалённо",
+    "full_s": 0.20209608296863735,
+    "full_parts": [
+      {
+        "tokens": 977,
+        "work_format": "удалённо"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106842718,
+    "length": 3764,
+    "reference": "офис",
+    "full": "не указано",
+    "full_s": 0.22329291701316833,
+    "full_parts": [
+      {
+        "tokens": 749,
+        "work_format": "не указано"
+      }
+    ],
+    "chunks": "офис",
+    "chunks_s": 0.5388310419511981,
+    "chunks_parts": [
+      {
+        "tokens": 372,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 373,
+        "work_format": "офис"
+      },
+      {
+        "tokens": 109,
+        "work_format": "не указано"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 105933487,
+    "length": 3604,
+    "reference": "офис",
+    "chunks": "офис",
+    "chunks_s": 0.5066121249692515,
+    "chunks_parts": [
+      {
+        "tokens": 369,
+        "work_format": "офис"
+      },
+      {
+        "tokens": 369,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 102,
+        "work_format": "офис"
+      }
+    ],
+    "full": "офис",
+    "full_s": 0.20235908299218863,
+    "full_parts": [
+      {
+        "tokens": 742,
+        "work_format": "офис"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106581529,
+    "length": 3268,
+    "reference": "не указано",
+    "full": "не указано",
+    "full_s": 0.20458129199687392,
+    "full_parts": [
+      {
+        "tokens": 652,
+        "work_format": "не указано"
+      }
+    ],
+    "chunks": "не указано",
+    "chunks_s": 0.34539833397138864,
+    "chunks_parts": [
+      {
+        "tokens": 369,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 332,
+        "work_format": "не указано"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106776927,
+    "length": 3246,
+    "reference": "удалённо",
+    "chunks": "не указано",
+    "chunks_s": 0.3297581250080839,
+    "chunks_parts": [
+      {
+        "tokens": 363,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 355,
+        "work_format": "не указано"
+      }
+    ],
+    "full": "не указано",
+    "full_s": 0.24208595900563523,
+    "full_parts": [
+      {
+        "tokens": 675,
+        "work_format": "не указано"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106774102,
+    "length": 3236,
+    "reference": "удалённо",
+    "full": "удалённо",
+    "full_s": 0.20567779202247038,
+    "full_parts": [
+      {
+        "tokens": 665,
+        "work_format": "удалённо"
+      }
+    ],
+    "chunks": "удалённо",
+    "chunks_s": 0.3324329999741167,
+    "chunks_parts": [
+      {
+        "tokens": 367,
+        "work_format": "удалённо"
+      },
+      {
+        "tokens": 346,
+        "work_format": "не указано"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106177002,
+    "length": 3013,
+    "reference": "удалённо",
+    "chunks": "удалённо",
+    "chunks_s": 0.3407812920049764,
+    "chunks_parts": [
+      {
+        "tokens": 371,
+        "work_format": "удалённо"
+      },
+      {
+        "tokens": 337,
+        "work_format": "не указано"
+      }
+    ],
+    "full": "удалённо",
+    "full_s": 0.20044679200509563,
+    "full_parts": [
+      {
+        "tokens": 657,
+        "work_format": "удалённо"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106096324,
+    "length": 2829,
+    "reference": "удалённо",
+    "full": "удалённо",
+    "full_s": 0.19771412503905594,
+    "full_parts": [
+      {
+        "tokens": 571,
+        "work_format": "удалённо"
+      }
+    ],
+    "chunks": "удалённо",
+    "chunks_s": 0.27316079201409593,
+    "chunks_parts": [
+      {
+        "tokens": 367,
+        "work_format": "удалённо"
+      },
+      {
+        "tokens": 251,
+        "work_format": "удалённо"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 107207033,
+    "length": 2775,
+    "reference": "удалённо",
+    "chunks": "удалённо",
+    "chunks_s": 0.2802489580353722,
+    "chunks_parts": [
+      {
+        "tokens": 372,
+        "work_format": "удалённо"
+      },
+      {
+        "tokens": 247,
+        "work_format": "офис"
+      }
+    ],
+    "full": "удалённо",
+    "full_s": 0.2004806250333786,
+    "full_parts": [
+      {
+        "tokens": 566,
+        "work_format": "удалённо"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106905938,
+    "length": 2769,
+    "reference": "гибрид",
+    "full": "офис",
+    "full_s": 0.19753154198406264,
+    "full_parts": [
+      {
+        "tokens": 580,
+        "work_format": "офис"
+      }
+    ],
+    "chunks": "офис",
+    "chunks_s": 0.27521862502908334,
+    "chunks_parts": [
+      {
+        "tokens": 365,
+        "work_format": "офис"
+      },
+      {
+        "tokens": 260,
+        "work_format": "не указано"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106442272,
+    "length": 2704,
+    "reference": "удалённо",
+    "chunks": "удалённо",
+    "chunks_s": 0.2825523749925196,
+    "chunks_parts": [
+      {
+        "tokens": 378,
+        "work_format": "удалённо"
+      },
+      {
+        "tokens": 260,
+        "work_format": "не указано"
+      }
+    ],
+    "full": "удалённо",
+    "full_s": 0.20391399995423853,
+    "full_parts": [
+      {
+        "tokens": 578,
+        "work_format": "удалённо"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 107213156,
+    "length": 2700,
+    "reference": "удалённо",
+    "full": "не указано",
+    "full_s": 0.20293849997688085,
+    "full_parts": [
+      {
+        "tokens": 579,
+        "work_format": "не указано"
+      }
+    ],
+    "chunks": "гибрид",
+    "chunks_s": 0.2758598750224337,
+    "chunks_parts": [
+      {
+        "tokens": 363,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 259,
+        "work_format": "гибрид"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106737605,
+    "length": 2658,
+    "reference": "удалённо",
+    "chunks": "удалённо",
+    "chunks_s": 0.2714279579813592,
+    "chunks_parts": [
+      {
+        "tokens": 369,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 242,
+        "work_format": "удалённо"
+      }
+    ],
+    "full": "удалённо",
+    "full_s": 0.19774695800151676,
+    "full_parts": [
+      {
+        "tokens": 561,
+        "work_format": "удалённо"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106994021,
+    "length": 2557,
+    "reference": "удалённо",
+    "full": "удалённо",
+    "full_s": 0.19789579196367413,
+    "full_parts": [
+      {
+        "tokens": 614,
+        "work_format": "удалённо"
+      }
+    ],
+    "chunks": "удалённо",
+    "chunks_s": 0.298072042001877,
+    "chunks_parts": [
+      {
+        "tokens": 363,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 295,
+        "work_format": "удалённо"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 103116237,
+    "length": 2533,
+    "reference": "удалённо",
+    "chunks": "удалённо",
+    "chunks_s": 0.2524465410388075,
+    "chunks_parts": [
+      {
+        "tokens": 364,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 161,
+        "work_format": "удалённо"
+      }
+    ],
+    "full": "удалённо",
+    "full_s": 0.1988609999534674,
+    "full_parts": [
+      {
+        "tokens": 481,
+        "work_format": "удалённо"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 105724691,
+    "length": 2525,
+    "reference": "удалённо",
+    "full": "офис",
+    "full_s": 0.20008287503151223,
+    "full_parts": [
+      {
+        "tokens": 511,
+        "work_format": "офис"
+      }
+    ],
+    "chunks": "офис",
+    "chunks_s": 0.2642995839705691,
+    "chunks_parts": [
+      {
+        "tokens": 374,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 191,
+        "work_format": "офис"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106727870,
+    "length": 2518,
+    "reference": "офис",
+    "chunks": "офис",
+    "chunks_s": 0.28225279098842293,
+    "chunks_parts": [
+      {
+        "tokens": 364,
+        "work_format": "не указано"
+      },
+      {
+        "tokens": 214,
+        "work_format": "офис"
+      }
+    ],
+    "full": "офис",
+    "full_s": 0.20042670896509662,
+    "full_parts": [
+      {
+        "tokens": 533,
+        "work_format": "офис"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 107205893,
+    "length": 2503,
+    "reference": "удалённо",
+    "full": "удалённо",
+    "full_s": 0.2022677079658024,
+    "full_parts": [
+      {
+        "tokens": 487,
+        "work_format": "удалённо"
+      }
+    ],
+    "chunks": "удалённо",
+    "chunks_s": 0.25035895803011954,
+    "chunks_parts": [
+      {
+        "tokens": 372,
+        "work_format": "удалённо"
+      },
+      {
+        "tokens": 167,
+        "work_format": "удалённо"
+      }
+    ]
+  },
+  {
+    "vacancy_id": 106560597,
+    "length": 2464,
+    "reference": "удалённо",
+    "chunks": "удалённо",
+    "chunks_s": 0.2792999579687603,
+    "chunks_parts": [
+      {
+        "tokens": 363,
+        "work_format": "удалённо"
+      },
+      {
+        "tokens": 212,
+        "work_format": "удалённо"
+      }
+    ],
+    "full": "удалённо",
+    "full_s": 0.1961602919618599,
+    "full_parts": [
+      {
+        "tokens": 532,
+        "work_format": "удалённо"
+      }
+    ]
+  }
+]

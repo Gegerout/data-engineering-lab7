@@ -1,0 +1,151 @@
+2026-12-15T15:46:08.971+00:00 start pid 11484 mobile-decisions chunks True
+2026-12-15T15:46:09.037+00:00 read 75 101019344
+2026-12-15T15:46:09.337+00:00 committed 76 {"vacancy_id": 101019344, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:09.327+00:00"}
+2026-12-15T15:46:09.379+00:00 read 76 99856776
+2026-12-15T15:46:09.788+00:00 committed 77 {"vacancy_id": 99856776, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:09.780+00:00"}
+2026-12-15T15:46:09.788+00:00 read 77 99856747
+2026-12-15T15:46:10.195+00:00 committed 78 {"vacancy_id": 99856747, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:10.187+00:00"}
+2026-12-15T15:46:10.198+00:00 read 78 93315537
+2026-12-15T15:46:10.507+00:00 committed 79 {"vacancy_id": 93315537, "grade": "senior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:10.498+00:00"}
+2026-12-15T15:46:10.507+00:00 read 79 93315534
+2026-12-15T15:46:10.778+00:00 committed 80 {"vacancy_id": 93315534, "grade": "senior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:10.770+00:00"}
+2026-12-15T15:46:10.779+00:00 read 80 93095534
+2026-12-15T15:46:11.174+00:00 committed 81 {"vacancy_id": 93095534, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:11.170+00:00"}
+2026-12-15T15:46:11.174+00:00 read 81 88775223
+2026-12-15T15:46:11.551+00:00 committed 82 {"vacancy_id": 88775223, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:11.542+00:00"}
+2026-12-15T15:46:11.551+00:00 read 82 88775220
+2026-12-15T15:46:11.931+00:00 committed 83 {"vacancy_id": 88775220, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:11.922+00:00"}
+2026-12-15T15:46:11.931+00:00 read 83 87943193
+2026-12-15T15:46:12.386+00:00 committed 84 {"vacancy_id": 87943193, "grade": "middle", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:12.378+00:00"}
+2026-12-15T15:46:12.386+00:00 read 84 107219067
+2026-12-15T15:46:12.821+00:00 committed 85 {"vacancy_id": 107219067, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:12.816+00:00"}
+2026-12-15T15:46:12.821+00:00 read 85 107217739
+2026-12-15T15:46:13.107+00:00 committed 86 {"vacancy_id": 107217739, "grade": "senior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:13.101+00:00"}
+2026-12-15T15:46:13.107+00:00 read 86 107217029
+2026-12-15T15:46:13.506+00:00 committed 87 {"vacancy_id": 107217029, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:13.500+00:00"}
+2026-12-15T15:46:13.506+00:00 read 87 107213463
+2026-12-15T15:46:13.776+00:00 committed 88 {"vacancy_id": 107213463, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:13.771+00:00"}
+2026-12-15T15:46:13.776+00:00 read 88 107213156
+2026-12-15T15:46:14.349+00:00 committed 89 {"vacancy_id": 107213156, "grade": "junior", "work_format": "гибрид", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:14.336+00:00"}
+2026-12-15T15:46:14.349+00:00 read 89 107211223
+2026-12-15T15:46:14.676+00:00 committed 90 {"vacancy_id": 107211223, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:14.671+00:00"}
+2026-12-15T15:46:14.676+00:00 read 90 107211044
+2026-12-15T15:46:15.004+00:00 committed 91 {"vacancy_id": 107211044, "grade": "middle", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:15.000+00:00"}
+2026-12-15T15:46:15.004+00:00 read 91 107207578
+2026-12-15T15:46:15.382+00:00 committed 92 {"vacancy_id": 107207578, "grade": "middle", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:15.374+00:00"}
+2026-12-15T15:46:15.382+00:00 read 92 107207033
+2026-12-15T15:46:15.848+00:00 committed 93 {"vacancy_id": 107207033, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:15.843+00:00"}
+2026-12-15T15:46:15.848+00:00 read 93 107205893
+2026-12-15T15:46:16.304+00:00 committed 94 {"vacancy_id": 107205893, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:16.293+00:00"}
+2026-12-15T15:46:16.304+00:00 read 94 107199542
+2026-12-15T15:46:16.548+00:00 committed 95 {"vacancy_id": 107199542, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:16.537+00:00"}
+2026-12-15T15:46:16.548+00:00 read 95 107196858
+2026-12-15T15:46:16.983+00:00 committed 96 {"vacancy_id": 107196858, "grade": "senior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:16.973+00:00"}
+2026-12-15T15:46:16.983+00:00 read 96 107195440
+2026-12-15T15:46:17.708+00:00 committed 97 {"vacancy_id": 107195440, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:17.694+00:00"}
+2026-12-15T15:46:17.708+00:00 read 97 107195286
+2026-12-15T15:46:17.907+00:00 committed 98 {"vacancy_id": 107195286, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:17.897+00:00"}
+2026-12-15T15:46:17.907+00:00 read 98 107188717
+2026-12-15T15:46:18.341+00:00 committed 99 {"vacancy_id": 107188717, "grade": "middle", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:18.330+00:00"}
+2026-12-15T15:46:18.341+00:00 read 99 107187506
+2026-12-15T15:46:18.627+00:00 committed 100 {"vacancy_id": 107187506, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:18.616+00:00"}
+2026-12-15T15:46:18.627+00:00 read 100 107186217
+2026-12-15T15:46:19.055+00:00 committed 101 {"vacancy_id": 107186217, "grade": "middle", "work_format": "гибрид", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:19.050+00:00"}
+2026-12-15T15:46:19.056+00:00 read 101 107178430
+2026-12-15T15:46:19.328+00:00 committed 102 {"vacancy_id": 107178430, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:19.321+00:00"}
+2026-12-15T15:46:19.329+00:00 read 102 107172385
+2026-12-15T15:46:19.760+00:00 committed 103 {"vacancy_id": 107172385, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:19.753+00:00"}
+2026-12-15T15:46:19.761+00:00 read 103 107164531
+2026-12-15T15:46:19.968+00:00 committed 104 {"vacancy_id": 107164531, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:19.958+00:00"}
+2026-12-15T15:46:19.969+00:00 read 104 107012610
+2026-12-15T15:46:20.204+00:00 committed 105 {"vacancy_id": 107012610, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:20.194+00:00"}
+2026-12-15T15:46:20.204+00:00 read 105 106994021
+2026-12-15T15:46:20.677+00:00 committed 106 {"vacancy_id": 106994021, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:20.667+00:00"}
+2026-12-15T15:46:20.677+00:00 read 106 106981880
+2026-12-15T15:46:20.919+00:00 committed 107 {"vacancy_id": 106981880, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:20.907+00:00"}
+2026-12-15T15:46:20.919+00:00 read 107 106971824
+2026-12-15T15:46:21.156+00:00 committed 108 {"vacancy_id": 106971824, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:21.149+00:00"}
+2026-12-15T15:46:21.156+00:00 read 108 106925172
+2026-12-15T15:46:21.465+00:00 committed 109 {"vacancy_id": 106925172, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:21.453+00:00"}
+2026-12-15T15:46:21.465+00:00 read 109 106917544
+2026-12-15T15:46:21.849+00:00 committed 110 {"vacancy_id": 106917544, "grade": "middle", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:21.838+00:00"}
+2026-12-15T15:46:21.849+00:00 read 110 106916309
+2026-12-15T15:46:22.146+00:00 committed 111 {"vacancy_id": 106916309, "grade": "senior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:22.142+00:00"}
+2026-12-15T15:46:22.146+00:00 read 111 106906819
+2026-12-15T15:46:22.890+00:00 committed 112 {"vacancy_id": 106906819, "grade": "lead", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:22.881+00:00"}
+2026-12-15T15:46:22.890+00:00 read 112 106905938
+2026-12-15T15:46:23.348+00:00 committed 113 {"vacancy_id": 106905938, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:23.339+00:00"}
+2026-12-15T15:46:23.349+00:00 read 113 106899382
+2026-12-15T15:46:23.771+00:00 committed 114 {"vacancy_id": 106899382, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:23.760+00:00"}
+2026-12-15T15:46:23.771+00:00 read 114 106898439
+2026-12-15T15:46:24.054+00:00 committed 115 {"vacancy_id": 106898439, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:24.042+00:00"}
+2026-12-15T15:46:24.054+00:00 read 115 106878924
+2026-12-15T15:46:24.247+00:00 committed 116 {"vacancy_id": 106878924, "grade": "middle", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:24.242+00:00"}
+2026-12-15T15:46:24.247+00:00 read 116 106737605
+2026-12-15T15:46:24.713+00:00 committed 117 {"vacancy_id": 106737605, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:24.700+00:00"}
+2026-12-15T15:46:24.713+00:00 read 117 106727870
+2026-12-15T15:46:25.221+00:00 committed 118 {"vacancy_id": 106727870, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:25.217+00:00"}
+2026-12-15T15:46:25.221+00:00 read 118 106703929
+2026-12-15T15:46:25.617+00:00 committed 119 {"vacancy_id": 106703929, "grade": "middle", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:25.609+00:00"}
+2026-12-15T15:46:25.617+00:00 read 119 106586762
+2026-12-15T15:46:25.889+00:00 committed 120 {"vacancy_id": 106586762, "grade": "middle", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:25.878+00:00"}
+2026-12-15T15:46:25.889+00:00 read 120 106585216
+2026-12-15T15:46:26.263+00:00 committed 121 {"vacancy_id": 106585216, "grade": "middle", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:26.258+00:00"}
+2026-12-15T15:46:26.263+00:00 read 121 106448475
+2026-12-15T15:46:26.497+00:00 committed 122 {"vacancy_id": 106448475, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:26.489+00:00"}
+2026-12-15T15:46:26.497+00:00 read 122 106442272
+2026-12-15T15:46:26.954+00:00 committed 123 {"vacancy_id": 106442272, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:26.945+00:00"}
+2026-12-15T15:46:26.954+00:00 read 123 106440610
+2026-12-15T15:46:27.333+00:00 committed 124 {"vacancy_id": 106440610, "grade": "middle", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:27.327+00:00"}
+2026-12-15T15:46:27.334+00:00 read 124 106431146
+2026-12-15T15:46:27.574+00:00 committed 125 {"vacancy_id": 106431146, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:27.563+00:00"}
+2026-12-15T15:46:27.574+00:00 read 125 106341721
+2026-12-15T15:46:27.962+00:00 committed 126 {"vacancy_id": 106341721, "grade": "middle", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:27.957+00:00"}
+2026-12-15T15:46:27.962+00:00 read 126 106177002
+2026-12-15T15:46:28.474+00:00 committed 127 {"vacancy_id": 106177002, "grade": "middle", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:28.464+00:00"}
+2026-12-15T15:46:28.475+00:00 read 127 106027141
+2026-12-15T15:46:28.909+00:00 committed 128 {"vacancy_id": 106027141, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:28.898+00:00"}
+2026-12-15T15:46:28.909+00:00 read 128 106011110
+2026-12-15T15:46:29.127+00:00 committed 129 {"vacancy_id": 106011110, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:29.121+00:00"}
+2026-12-15T15:46:29.128+00:00 read 129 105990997
+2026-12-15T15:46:29.395+00:00 committed 130 {"vacancy_id": 105990997, "grade": "middle", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:29.391+00:00"}
+2026-12-15T15:46:29.395+00:00 read 130 105968418
+2026-12-15T15:46:29.627+00:00 committed 131 {"vacancy_id": 105968418, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:29.622+00:00"}
+2026-12-15T15:46:29.628+00:00 read 131 105959736
+2026-12-15T15:46:29.820+00:00 committed 132 {"vacancy_id": 105959736, "grade": "senior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:29.816+00:00"}
+2026-12-15T15:46:29.820+00:00 read 132 105934932
+2026-12-15T15:46:30.181+00:00 committed 133 {"vacancy_id": 105934932, "grade": "junior", "work_format": "гибрид", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:30.174+00:00"}
+2026-12-15T15:46:30.181+00:00 read 133 105934558
+2026-12-15T15:46:30.472+00:00 committed 134 {"vacancy_id": 105934558, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:30.464+00:00"}
+2026-12-15T15:46:30.472+00:00 read 134 105933487
+2026-12-15T15:46:31.076+00:00 committed 135 {"vacancy_id": 105933487, "grade": "senior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:31.068+00:00"}
+2026-12-15T15:46:31.076+00:00 read 135 105914972
+2026-12-15T15:46:31.545+00:00 committed 136 {"vacancy_id": 105914972, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:31.540+00:00"}
+2026-12-15T15:46:31.545+00:00 read 136 105910948
+2026-12-15T15:46:31.834+00:00 committed 137 {"vacancy_id": 105910948, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:31.829+00:00"}
+2026-12-15T15:46:31.834+00:00 read 137 105789271
+2026-12-15T15:46:32.309+00:00 committed 138 {"vacancy_id": 105789271, "grade": "senior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:32.305+00:00"}
+2026-12-15T15:46:32.309+00:00 read 138 105724691
+2026-12-15T15:46:32.813+00:00 committed 139 {"vacancy_id": 105724691, "grade": "middle", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:32.802+00:00"}
+2026-12-15T15:46:32.813+00:00 read 139 104729374
+2026-12-15T15:46:33.330+00:00 committed 140 {"vacancy_id": 104729374, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:33.322+00:00"}
+2026-12-15T15:46:33.330+00:00 read 140 104598168
+2026-12-15T15:46:33.795+00:00 committed 141 {"vacancy_id": 104598168, "grade": "junior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:33.791+00:00"}
+2026-12-15T15:46:33.795+00:00 read 141 103605799
+2026-12-15T15:46:34.155+00:00 committed 142 {"vacancy_id": 103605799, "grade": "senior", "work_format": "офис", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:34.148+00:00"}
+2026-12-15T15:46:34.155+00:00 read 142 103116237
+2026-12-15T15:46:34.579+00:00 committed 143 {"vacancy_id": 103116237, "grade": "senior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:34.572+00:00"}
+2026-12-15T15:46:34.580+00:00 read 143 102782076
+2026-12-15T15:46:34.844+00:00 committed 144 {"vacancy_id": 102782076, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:34.837+00:00"}
+2026-12-15T15:46:34.844+00:00 read 144 100308149
+2026-12-15T15:46:35.107+00:00 committed 145 {"vacancy_id": 100308149, "grade": "junior", "work_format": "удалённо", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:35.100+00:00"}
+2026-12-15T15:46:35.107+00:00 read 145 98954915
+2026-12-15T15:46:35.550+00:00 committed 146 {"vacancy_id": 98954915, "grade": "senior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:35.547+00:00"}
+2026-12-15T15:46:35.550+00:00 read 146 67980553
+2026-12-15T15:46:35.942+00:00 committed 147 {"vacancy_id": 67980553, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:35.935+00:00"}
+2026-12-15T15:46:35.942+00:00 read 147 67980377
+2026-12-15T15:46:36.339+00:00 committed 148 {"vacancy_id": 67980377, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:36.331+00:00"}
+2026-12-15T15:46:36.339+00:00 read 148 107154419
+2026-12-15T15:46:36.620+00:00 committed 149 {"vacancy_id": 107154419, "grade": "middle", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:36.613+00:00"}
+2026-12-15T15:46:36.620+00:00 read 149 107153229
+2026-12-15T15:46:36.885+00:00 committed 150 {"vacancy_id": 107153229, "grade": "junior", "work_format": "не указано", "model": "ai-forever/FRIDA-Decisions", "answered_at": "2026-12-15T15:46:36.878+00:00"}
